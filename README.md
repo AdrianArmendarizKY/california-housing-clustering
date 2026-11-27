@@ -4,7 +4,7 @@ A small machine learning demo that groups California neighborhoods into six regi
 
 ## What it does
 
-1. Loads the California Housing dataset (1990 census, one row per census block group) and keeps three columns: latitude, longitude, and median income.
+1. Loads the California Housing dataset (20,640 neighborhoods from the 1990 census, one row per census block group) and keeps three columns: latitude, longitude, and median income.
 2. Splits the data into training (80%) and test (20%) sets.
 3. Uses K-Means clustering to sort the neighborhoods into six groups, then plots the groups on a map-style scatter plot.
 4. Trains three classifiers to predict each neighborhood's group: Logistic Regression, Random Forest, and K-Nearest Neighbors.
